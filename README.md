@@ -24,3 +24,4 @@ Hold the **Inspect** hotkey to freeze the display and scroll through history wit
 - Frames lost to late death confirm
 - Failed waterboost
 - 2nd blockless
+- TAS Awake

@@ -9,6 +9,7 @@ using Celeste.Mod.AxiomeToolbox.SecondBlockless;
 using Celeste.Mod.AxiomeToolbox.WaterBoost;
 using Celeste.Mod.AxiomeToolbox.StopTimerWhenPaused;
 using Celeste.Mod.AxiomeToolbox.Timeline;
+using Celeste.Mod.AxiomeToolbox.TASAwake;
 using Celeste.Mod.AxiomeToolbox.UI;
 using FMOD.Studio;
 using MonoMod.ModInterop;
@@ -48,6 +49,9 @@ public class AxiomeToolboxModule : EverestModule {
         WaterBoostDetector.Load();
         StopTimerWhenPausedManager.Load();
         SecondBlocklessDetector.Load();
+        PlexDetector.PlexDetector.Load();
+        TASAwakeDetector.Load();
+        HCBDetector.HCBDetector.Load();
         typeof(SaveLoadIntegration).ModInterop();
         typeof(RoomTimerIntegration).ModInterop();
         SaveLoadInstance = SaveLoadIntegration.RegisterSaveLoadAction(
@@ -67,6 +71,9 @@ public class AxiomeToolboxModule : EverestModule {
     public override void Unload() {
         TimelineTracker.Unload();
         SecondBlocklessDetector.Unload();
+        PlexDetector.PlexDetector.Unload();
+        HCBDetector.HCBDetector.Unload();
+        TASAwakeDetector.Unload();
         CheckpointPlacementManager.Unload();
         BadCornerBoostDetector.Unload();
         DeathConfirmDetector.Unload();
@@ -91,6 +98,8 @@ public class AxiomeToolboxModule : EverestModule {
         if (!Settings.Enabled) return;
         CheckpointPlacementManager.OnLoadState(d, level);
         SecondBlocklessDetector.Reset();
+        PlexDetector.PlexDetector.Reset();
+        TASAwakeDetector.OnLoadState(level);
     }
 
     private static void OnBeforeSaveState(Level level) {

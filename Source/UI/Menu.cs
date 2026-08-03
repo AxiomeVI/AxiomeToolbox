@@ -4,6 +4,8 @@ using Celeste.Mod.AxiomeToolbox.DeathConfirm;
 using Celeste.Mod.AxiomeToolbox.MenuTiming;
 using Celeste.Mod.AxiomeToolbox.WaterBoost;
 using Celeste.Mod.AxiomeToolbox.SecondBlockless;
+using Celeste.Mod.AxiomeToolbox.PlexDetector;
+using Celeste.Mod.AxiomeToolbox.TASAwake;
 using Celeste.Mod.AxiomeToolbox.StopTimerWhenPaused;
 using Celeste.Mod.AxiomeToolbox.Timeline;
 using Monocle;
@@ -49,6 +51,18 @@ public static class ModMenuOptions {
         detectionSubMenu.Add(new TextMenu.OnOff(
             Dialog.Clean(DialogIds.DetectSecondBlocklessId), _settings.DetectSecondBlockless)
             .Change(v => { _settings.DetectSecondBlockless = v; if (!v) SecondBlocklessDetector.Reset(); }));
+
+        detectionSubMenu.Add(new TextMenu.OnOff(
+            Dialog.Clean(DialogIds.DetectPlexId), _settings.DetectPlex)
+            .Change(v => { _settings.DetectPlex = v; if (!v) PlexDetector.PlexDetector.Reset(); }));
+
+        detectionSubMenu.Add(new TextMenu.OnOff(
+            Dialog.Clean(DialogIds.DetectHCBId), _settings.DetectHCB)
+            .Change(v => { _settings.DetectHCB = v; if (!v) TASAwakeDetector.Reset(); }));
+
+        detectionSubMenu.Add(new TextMenu.OnOff(
+            Dialog.Clean(DialogIds.DetectTASAwakeId), _settings.DetectTASAwake)
+            .Change(v => { _settings.DetectTASAwake = v; if (!v) TASAwakeDetector.Reset(); }));
 
         // ── Timeline submenu ──────────────────────────────────────────────────
         int[] windowSizes = [30, 60, 120, 300];
@@ -130,6 +144,8 @@ public static class ModMenuOptions {
                     MenuTimingDetector.Reset();
                     WaterBoostDetector.Reset();
                     SecondBlocklessDetector.Reset();
+                    PlexDetector.PlexDetector.Reset();
+                    TASAwakeDetector.Reset();
                     CheckpointPlacementManager.ClearAll();
                     StopTimerWhenPausedManager.Reset();
                     TimelineTracker.Reset();

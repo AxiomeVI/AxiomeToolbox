@@ -23,7 +23,7 @@ public class AxiomeToolboxModuleSettings : EverestModuleSettings {
     public string CheckpointColor { get; set; } = "00FFFF";  // Cyan
 
     [SettingName(DialogIds.DetectBadCornerBoostId)]
-    public bool DetectBadCornerBoost { get; set; } = true;
+    public bool DetectBadCornerBoost { get; set; } = false;
 
     [SettingName(DialogIds.DetectLostDeathFramesId)]
     public bool DetectLostDeathFrames { get; set; } = true;
@@ -32,14 +32,23 @@ public class AxiomeToolboxModuleSettings : EverestModuleSettings {
     public bool DetectMenuTimingLoss { get; set; } = true;
 
     [SettingName(DialogIds.DetectFailedWaterBoostId)]
-    public bool DetectFailedWaterBoost { get; set; } = true;
+    public bool DetectFailedWaterBoost { get; set; } = false;
 
     [SettingName(DialogIds.DetectSecondBlocklessId)]
-    public bool DetectSecondBlockless { get; set; } = true;
+    public bool DetectSecondBlockless { get; set; } = false;
+    
+    [SettingName(DialogIds.DetectPlexId)]
+    public bool DetectPlex { get; set; } = false;
+
+    [SettingName(DialogIds.DetectHCBId)]
+    public bool DetectHCB { get; set; } = false;
+
+    [SettingName(DialogIds.DetectTASAwakeId)]
+    public bool DetectTASAwake { get; set; } = false;
 
     [SettingName(DialogIds.TimelineEnabledId)]
     [SettingIgnore]
-    public bool TimelineEnabled { get; set; } = true;
+    public bool TimelineEnabled { get; set; } = false;
 
     [SettingName(DialogIds.TimelinePositionId)]
     [SettingIgnore]

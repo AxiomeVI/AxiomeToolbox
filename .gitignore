@@ -1,5 +1,7 @@
 libs/
 TODO
+.vscode
+TAS tests/
 
 # Packaged mods
 AxiomeToolbox.zip

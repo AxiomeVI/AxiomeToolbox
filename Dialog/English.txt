@@ -47,9 +47,94 @@ AT_2BL_SECOND_JUMP_LATE_PLURAL=               {0} frames late on coyote jump
 AT_2BL_JUMP_HELD=                             coyote jump held 1 frame
 AT_2BL_JUMP_HELD_PLURAL=                      coyote jump held {0} frames
 
+# ============================== Plex ==========================================
+AT_DETECT_PLEX=                               Detect plex errors
+AT_PLEX_TOO_MUCH_RIGHT=                       held right {0} frames before demo (max 1)
+AT_PLEX_EXT_JUMP_EARLY=                       1 frame early on extension jump
+AT_PLEX_EXT_JUMP_EARLY_PLURAL=                {0} frames early on extension jump
+AT_PLEX_EXT_JUMP_LATE=                        1 frame late on extension jump
+AT_PLEX_EXT_JUMP_LATE_PLURAL=                 {0} frames late on extension jump
+AT_PLEX_EXT_JUMP_OK=                          extension jump on frame {0}
+AT_PLEX_UPRIGHT_EARLY=                        1 frame early on upright
+AT_PLEX_UPRIGHT_EARLY_PLURAL=                 {0} frames early on upright
+AT_PLEX_UPRIGHT_LATE=                         1 frame late on upright
+AT_PLEX_UPRIGHT_LATE_PLURAL=                  {0} frames late on upright
+AT_PLEX_UPRIGHT_GOOD=                         upright on frame {0} (ext f{1})
+
 # ============================== Timeline ========================================
 AT_TIMELINE=                                  Timeline
 AT_TIMELINE_ENABLED=                          Show timeline
 AT_TIMELINE_POSITION=                         Position
 AT_TIMELINE_WINDOW_SIZE=                      Window length (frames)
 AT_TIMELINE_INSPECT=                          Inspect timeline
+
+# ============================== TAS Awake =====================================
+AT_DETECT_TAS_AWAKE=                          Detect TAS Awake
+
+# Room 1
+AT_TAS_AWAKE_DASH2_NOT_BUFFERED=              TAS Awake r1: 2nd dash not buffered
+AT_TAS_AWAKE_DASH3_NOT_BUFFERED=              TAS Awake r1: 3rd dash not buffered
+AT_TAS_AWAKE_DASH2_TOO_EARLY=                 TAS Awake r1: 2nd dash too early
+AT_TAS_AWAKE_DASH3_TOO_EARLY=                 TAS Awake r1: 3rd dash too early
+
+# Room 2 — vocab: bhop → ultra → jump after ultra → cb → dultra → jump after dultra
+AT_TAS_AWAKE_BHOP_TOO_EARLY=                     TAS Awake r2: bhop too early
+AT_TAS_AWAKE_BHOP_NOT_BUFFERED=                  TAS Awake r2: bhop not buffered
+AT_TAS_AWAKE_JUMP_NOT_HELD_ULTRA=                TAS Awake r2: jump not held to ultra
+AT_TAS_AWAKE_ULTRA_FRAME1=                       TAS Awake r2: ultra on frame 1
+AT_TAS_AWAKE_ULTRA_FRAME2=                       TAS Awake r2: ultra on frame 2
+AT_TAS_AWAKE_ULTRA_EARLY=                        TAS Awake r2: ultra too early
+AT_TAS_AWAKE_ULTRA_LATE=                         TAS Awake r2: ultra too late
+AT_TAS_AWAKE_JUMP_AFTER_ULTRA_NOT_BUFFERED=      TAS Awake r2: jump after ultra not buffered
+AT_TAS_AWAKE_JUMP_AFTER_ULTRA_TOO_EARLY=         TAS Awake r2: jump after ultra too early
+AT_TAS_AWAKE_CB_NOT_BUFFERED=                    TAS Awake r2: cb not buffered
+AT_TAS_AWAKE_CB_TOO_EARLY=                       TAS Awake r2: cb too early
+AT_TAS_AWAKE_JUMP_NOT_HELD_DULTRA=               TAS Awake r2: jump not held to dultra
+AT_TAS_AWAKE_DULTRA_FRAME2=                      TAS Awake r2: dultra on frame 2
+AT_TAS_AWAKE_DULTRA_EARLY=                       TAS Awake r2: dultra too early
+AT_TAS_AWAKE_DULTRA_LATE=                        TAS Awake r2: dultra too late
+AT_TAS_AWAKE_JUMP_AFTER_DULTRA_NOT_BUFFERED=     TAS Awake r2: jump after dultra not buffered
+AT_TAS_AWAKE_JUMP_AFTER_DULTRA_TOO_EARLY=        TAS Awake r2: jump after dultra too early
+AT_TAS_AWAKE_JUMP_AFTER_DULTRA_TOO_SHORT=        TAS Awake r2: jump after dultra too short
+AT_TAS_AWAKE_JUMP_AFTER_DULTRA_TOO_LONG=         TAS Awake r2: jump after dultra too long
+AT_TAS_AWAKE_SPEED_LOW=                          TAS Awake r2: speed too low
+AT_TAS_AWAKE_DOWN_HELD_BHOP=                     TAS Awake r2: crouched jump on bhop
+AT_TAS_AWAKE_DOWN_HELD_JUMP_AFTER_ULTRA=         TAS Awake r2: crouched jump on jump after ultra
+AT_TAS_AWAKE_DOWN_HELD_CB=                       TAS Awake r2: crouched jump on cb
+
+# Room 3 — vocab: bhop → cb → ultra1 → jump after ultra1 → ultra2
+AT_TAS_AWAKE_R3_BHOP_TOO_EARLY=                  TAS Awake r3: bhop too early
+AT_TAS_AWAKE_R3_BHOP_TOO_LATE=                   TAS Awake r3: bhop too late
+AT_TAS_AWAKE_R3_CB_TOO_EARLY=                    TAS Awake r3: cb too early
+AT_TAS_AWAKE_R3_CB_NOT_BUFFERED=                 TAS Awake r3: cb not buffered
+AT_TAS_AWAKE_R3_ULTRA1_EARLY=                    TAS Awake r3: ultra1 too early
+AT_TAS_AWAKE_R3_ULTRA1_LATE=                     TAS Awake r3: ultra1 too late
+AT_TAS_AWAKE_R3_JUMP_NOT_HELD_ULTRA1=            TAS Awake r3: jump not held to ultra1
+AT_TAS_AWAKE_R3_JUMP_AFTER_ULTRA1_TOO_EARLY=     TAS Awake r3: jump after ultra1 too early
+AT_TAS_AWAKE_R3_JUMP_AFTER_ULTRA1_NOT_BUFFERED=  TAS Awake r3: jump after ultra1 not buffered
+AT_TAS_AWAKE_R3_DOWN_HELD_JUMP_AFTER_ULTRA1=     TAS Awake r3: crouched jump after ultra1
+AT_TAS_AWAKE_R3_ULTRA2_EARLY=                    TAS Awake r3: ultra2 too early
+AT_TAS_AWAKE_R3_ULTRA2_LATE=                     TAS Awake r3: ultra2 too late
+AT_TAS_AWAKE_R3_JUMP_NOT_HELD_ULTRA2=            TAS Awake r3: jump not held to ultra2
+
+# Room 4 — vocab: crouch jump (downright) → bhop → ultra
+AT_TAS_AWAKE_R4_DOWN_NOT_HELD=                   TAS Awake r4: down not held on crouch jump
+AT_TAS_AWAKE_R4_CROUCH_JUMP_TOO_EARLY=           TAS Awake r4: crouch jump too early
+AT_TAS_AWAKE_R4_CROUCH_JUMP_NOT_BUFFERED=        TAS Awake r4: crouch jump not buffered
+AT_TAS_AWAKE_R4_JUMP_TOO_SHORT=                  TAS Awake r4: jump too short
+AT_TAS_AWAKE_R4_JUMP_TOO_LONG=                   TAS Awake r4: jump too long
+AT_TAS_AWAKE_R4_BHOP_TOO_EARLY=                  TAS Awake r4: bhop too early
+AT_TAS_AWAKE_R4_BHOP_NOT_BUFFERED=               TAS Awake r4: bhop not buffered
+AT_TAS_AWAKE_R4_JUMP_NOT_HELD_ULTRA=             TAS Awake r4: jump not held to ultra
+AT_TAS_AWAKE_R4_ULTRA_EARLY=                     TAS Awake r4: ultra too early
+AT_TAS_AWAKE_R4_ULTRA_LATE=                      TAS Awake r4: ultra too late
+
+# ============================== HCB ==========================================
+AT_DETECT_HCB=                                Detect HCB errors
+AT_HCB_JUMP1_NOT_BUFFERED=                    HCB: jump not buffered
+AT_HCB_DASH1_NOT_BUFFERED=                    HCB: dash 1 not buffered
+AT_HCB_SWJ1_NOT_BUFFERED=                     HCB: super wall jump 1 not buffered
+AT_HCB_DASH2_NOT_BUFFERED=                    HCB: dash 2 not buffered
+AT_HCB_RIGHT_RELEASED_EARLY=                  HCB: right released {0} frames before dash
+AT_HCB_SWJ2_NOT_BUFFERED=                     HCB: super wall jump 2 not buffered
+AT_HCB_JUMP2_NOT_BUFFERED=                    HCB: jump 2 not buffered
