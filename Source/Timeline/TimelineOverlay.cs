@@ -22,7 +22,7 @@ public class TimelineOverlay : Entity {
     private float _mouseHudY;
 
     // ── Inspect hotkey ───────────────────────────────────────────────────
-    private readonly ComboHotkey _inspectHotkey = new(AxiomeToolboxModule.Settings.TimelineInspect);
+    private readonly ComboHotkey _inspectHotkey = new(() => AxiomeToolboxModule.Settings.TimelineInspect);
 
     // ── Highlight state ─────────────────────────────────────────────────
     private bool   _hasHighlight;

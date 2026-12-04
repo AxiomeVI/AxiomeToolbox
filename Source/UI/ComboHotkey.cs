@@ -8,7 +8,9 @@ namespace Celeste.Mod.AxiomeToolbox.Hotkeys;
 /// Pressed: rising-edge only (true for exactly one frame when combo activates).
 /// IsDown: true every frame all bound keys/buttons are held.
 /// Pattern taken from CelesteTAS Hotkeys.cs / SpeedrunTool HotkeyRebase.cs.
-internal class ComboHotkey(ButtonBinding binding) {
+// Takes a getter, not the binding: with no saved settings file, Everest creates the bindings
+// after Load(), so a binding captured in Load() stays null.
+internal class ComboHotkey(System.Func<ButtonBinding> getBinding) {
     // Shared input states — updated once per frame by UpdateStates()
     private static KeyboardState _kbState;
     private static GamePadState _padState;
@@ -28,6 +30,8 @@ internal class ComboHotkey(ButtonBinding binding) {
     }
 
     private bool Check() {
+        ButtonBinding binding = getBinding();
+        if (binding == null) return false;
         if (binding.Keys.Count > 0 && _kbState != default && binding.Keys.All(_kbState.IsKeyDown))
             return true;
         if (binding.Buttons.Count > 0 && _padState != default && binding.Buttons.All(_padState.IsButtonDown))
