@@ -4,7 +4,6 @@ using Celeste.Mod.AxiomeToolbox.DeathConfirm;
 using Celeste.Mod.AxiomeToolbox.MenuTiming;
 using Celeste.Mod.AxiomeToolbox.WaterBoost;
 using Celeste.Mod.AxiomeToolbox.SecondBlockless;
-using Celeste.Mod.AxiomeToolbox.StopTimerWhenPaused;
 using Celeste.Mod.AxiomeToolbox.Timeline;
 using Monocle;
 
@@ -18,11 +17,7 @@ public static class ModMenuOptions {
         TextMenu.OnOff _stopTimerWhenPaused = (TextMenu.OnOff)new TextMenu.OnOff(
             Dialog.Clean(DialogIds.StopTimerWhenPausedId),
             _settings.StopTimerWhenPaused) { Visible = _settings.Enabled }.Change(
-                value =>
-                {
-                    _settings.StopTimerWhenPaused = value;
-                    if (!value) StopTimerWhenPausedManager.Reset();
-                }
+                value => _settings.StopTimerWhenPaused = value
         );
 
         TextMenuExt.SubMenu detectionSubMenu = new(Dialog.Clean(DialogIds.DetectionRulesId), false)
@@ -131,7 +126,6 @@ public static class ModMenuOptions {
                     WaterBoostDetector.Reset();
                     SecondBlocklessDetector.Reset();
                     CheckpointPlacementManager.ClearAll();
-                    StopTimerWhenPausedManager.Reset();
                     TimelineTracker.Reset();
                 } else if (_settings.TimelineEnabled && Engine.Scene is Level lvl) {
                     TimelineTracker.EnsureOverlay(lvl);
