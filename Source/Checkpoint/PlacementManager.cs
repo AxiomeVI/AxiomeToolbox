@@ -18,8 +18,8 @@ namespace Celeste.Mod.AxiomeToolbox.Checkpoint {
             On.Celeste.Level.LoadLevel += OnLoadLevel;
             On.Celeste.Level.Update    += OnUpdate;
             On.Celeste.Level.End       += OnLevelEnd;
-            _placeHotkey = new ComboHotkey(AxiomeToolboxModule.Settings.PlaceCheckpoint);
-            _clearHotkey = new ComboHotkey(AxiomeToolboxModule.Settings.ClearCheckpoints);
+            _placeHotkey = new ComboHotkey(() => AxiomeToolboxModule.Settings.PlaceCheckpoint);
+            _clearHotkey = new ComboHotkey(() => AxiomeToolboxModule.Settings.ClearCheckpoints);
         }
 
         public static void Unload() {
